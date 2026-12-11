@@ -30,4 +30,28 @@ How it was run: facts gathered with `.github/prompts/audit.prompt.md` (last-chan
 
 **Confirmed by me (2026-12-11):** Yes, I agree with the verdicts overall. Most files needed to be rewritten because they were outdated or did not match the project anymore. USERS and TOOLS were still accurate, so I would keep them. I would also keep STYLE because the differences in the colors were already documented and fixed separately.
 
-## Audit 2: <YYYY-MM-DD> (final-iteration window, December 9 to 14)
+## Audit 2: 2026-12-11 (final-iteration window, December 9 to 14)
+
+How it was run: facts gathered with `.github/prompts/audit.prompt.md` by Claude Code (docs/DDR-016.md): last-changed dates from `git log -1`, what each file names, overlaps and conflicts, vendor names, and drift against the code. The prompt file says verdicts are mine, so the Verdict column is mine to fill in.
+
+"Last changed" means before this audit's PR.
+
+| File | Last changed | Names | Overlaps, conflicts or drift | Vendor names | Verdict (mine) |
+|---|---|---|---|---|---|
+| PROJECT.md | 2026-12-11 (`0632ca7`, my confirmation line) | ADR-001, EVALS.md, FEEDBACK.md | Thresholds match EVALS.md and DECISION-001. No conflict | Claude, D1 | |
+| USERS.md | 2026-11-12 (`3ca78d7`) | F-02; INT-01 to INT-03 | Audit 1 said "revisit after the Module 12 sessions add real users". Not revisited: still only the three interviews, while docs/FEEDBACK.md has 4 observed users (and session 4 was a finance student, outside the segment) | none | |
+| FEATURES.md | 2026-11-19 (`d5a6ce2`) | F-01 to F-06, AC-1 to AC-16, ADR-001/002, DDR-001/007/008/010 | Matches the build (AC-14 to AC-16 and AC-6 are in app.js and tested in evals/page.test.js). Session 4 said the skill name "Building a written case" (app.js line 19) was unclear; not in FEATURES yet | bolt.new, D1 | |
+| ARCHITECTURE.md | 2026-12-11 (`692c778`, Trust Boundary /entries rows) | ADR-001/002, AC-8, F-03, worker/src/index.js, app.js | Line 91 (HW-era history) names "ADR-003" for per-user identity; no ADR-003 exists, and docs/ADR-002.md now covers that ground | Cloudflare, D1, GitHub Pages, Supabase, bolt.new, AI Studio, Copilot, Claude Code | |
+| EVALS.md | 2026-12-11 (`0632ca7`, my confirmation lines) | AC-1 to AC-16, F-01/03/06, ADR-001/002, DDR-010/012 | Production verdict is still "Interim, 2026-11-19"; the final one is due after sessions 4 and 5 | bolt.new, AI Studio, ChatGPT, Claude Code, D1, GitHub Pages | |
+| TOOLS.md | 2026-11-12 (`674db2b`) | F-02, F-06, DDR-001/003, AUDIT.md | No row for ChatGPT, which was used as the second grader on 2026-11-19 (DDR-012). Every row still dated 2026-11-12 | Claude Code (Claude Opus 5.5), Copilot, bolt.new, AI Studio, Gemini (removed row), Cloudflare, D1, GitHub Pages, Supabase | |
+| DESIGN.md | 2026-11-12 (`ea2babd`) | AC-3/4/11/12, STYLE.md, styles.css | Says to fix the color drift "before the Dec 3 studio". Not fixed: styles.css still hard-codes `#526578` (3), `#1d5b32` (3), `#5a6775` (2), `#a02020` (1), `#b8c5d0` (1), `#fff` (1), and `--color-accent` is still defined and unused. styles.css last changed 2026-11-19 | none | |
+| STYLE.md | 2026-11-12 (`674db2b`) | AC-3/4, styles.css | "No new colors" still conflicts with styles.css (the same drift as DESIGN.md). Audit 1 kept it on the plan to fix the CSS before Dec 3, which didn't happen | none | |
+| STANDARDS.md | 2026-11-12 (`ea2babd`) | app.js, worker/src/index.js, wrangler.toml, CLAUDE.md | Same rules as CLAUDE.md by design (CLAUDE.md restates it for agents). No conflict | Copilot, wrangler | |
+| CLAUDE.md | 2026-11-12 (`ea2babd`) | AC-8, worker/src/index.js, wrangler.toml, the other context files | Overlaps STANDARDS.md by design. Rules still hold in the code (`textContent`, `bind()`, no key in the repo) | wrangler | |
+| SKILLS.md | 2026-11-12 (`ea2babd`) | app.js, ADR-002 | Line 12 cites "ADR-002" for "localStorage never failed; the network does". That is the HW-era ADR (relabeled in ARCHITECTURE.md), not docs/ADR-002.md, which is now also about localStorage. A reader will mix them up | AI Studio, bolt.new, Gemini | |
+| AGENTS.md (context/) | 2026-11-12 (`ea2babd`) | AGENTS.md | "Never write to context/ without a pull request": every context/ change since Audit 1 went through a PR (#1 to #12) | wrangler | |
+| AGENTS.md (root pointer) | 2026-11-02 (`004a251`, template) | context/AGENTS.md, context/CLAUDE.md | Points, doesn't copy. No conflict | none | |
+| .github/copilot-instructions.md (pointer) | 2026-11-02 (`004a251`, template) | CLAUDE.md, STANDARDS.md, DESIGN.md, FEATURES.md | Points, doesn't copy. No conflict | none | |
+
+### Changes made
+- (mine to fill in after the verdicts)
