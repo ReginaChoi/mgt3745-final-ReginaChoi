@@ -15,3 +15,4 @@
 | [DDR-011](DDR-011.md) | 2026-11-19 | User roles, README hours, DDR-007 to DDR-010 hours corrected | Claude Code (Claude Opus 5.5) | under 0.1 | matched to git log times | Done |
 | [DDR-012](DDR-012.md) | 2026-11-19 | Second grader for the real-user evidence rows | ChatGPT (OpenAI) | n/a | 11 of 12 agree | Done; my answers weren't committed first (noted) |
 | [DDR-013](DDR-013.md) | 2026-11-19 | Record both gradings, agreement count | Claude Code (Claude Opus 5.5) | under 0.1 | answers checked against what I pasted | Done |
+| [DDR-014](DDR-014.md) | 2026-12-11 | /entries route and eval rows in the Trust Boundary | Claude Code (Claude Opus 5.5) | under 0.1 | checked against the Worker, the eval file and index.html | Done |

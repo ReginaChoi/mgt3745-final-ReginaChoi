@@ -22,6 +22,8 @@ flowchart LR
 | Browser → Worker | The path ID, skill name, and evidence text a student types (1 to 200 chars, checked again on the server, AC-8) | Out of the student's device | Cloudflare, under free-tier terms; request IP and timestamp are logged by default |
 | Worker → D1 | The same three fields, stored with a timestamp | Within Cloudflare | Cloudflare stores it; I administer it |
 | Worker → Browser | **Every** evidence row in the table, not just the current student's | Back to any visitor | Anyone with the URL can read it. That's why the PROJECT.md guardrail bans names, IDs, and grades in evidence. Since 2026-11-19 the page *shows* only the saves this browser made (ADR-002), but the API still returns every row |
+| `/entries` route (GET and POST, worker/src/index.js) | GET returns every row in the D1 table; POST adds a row. There is no login and no user column | Both ways, to anyone | Anyone with the Worker URL can read every saved entry and add new ones. The page warns users of this next to the evidence box: "Everyone using this page can read saved evidence, so leave out names, emails, student IDs, and grades" (index.html) |
+| `npm test` → `/entries` | The code evals (evals/worker.test.js) POST test rows to the **deployed** Worker, so they go into the same table as real users' evidence | Out of my machine, into the production table | Me. Eval rows are marked by their `eval-` text, so they can be told apart from real saves. Never run `npm test` during a user session, because the save times are the only way to tell sessions apart |
 | Browser → its own localStorage | Which saves this browser made (path, skill, text) | Stays on the device | The student; clearing site data hides their evidence on the page, but the rows stay in D1 (ADR-002) |
 | My machine → Cloudflare | Code deploys and database exports through wrangler | Out | My Cloudflare login token, stored in my user config, never in the repo |
 | Repo → AI builders | Spec and context files I paste (bolt.new, AI Studio) or the repo itself (Copilot, Claude Code) | Out | Each vendor's terms; see context/TOOLS.md. No student data or credentials go to them |
@@ -33,7 +35,7 @@ flowchart LR
 | SQL values go through `bind()` | Structure (the only INSERT uses it) and instruction (CLAUDE.md, STANDARDS 7) | worker/src/index.js |
 | Evidence length 1 to 200 characters | Structure: the Worker returns 400 even if the page is bypassed | worker/src/index.js (AC-8) |
 | User text rendered with `textContent` | Instruction only (STANDARDS 5, CLAUDE.md); nothing stops a new `innerHTML` except review | app.js |
-| No personal data in evidence | Instruction only, and so far only in PROJECT.md. The page doesn't warn users yet; add a note next to the evidence box before Module 12 | PROJECT.md guardrail |
+| No personal data in evidence | Instruction only: the PROJECT.md guardrail, plus a note next to the evidence box since Module 12 (index.html). Nothing blocks a name or grade; `guardrail-personal-data.js` finds them after the fact | PROJECT.md guardrail, index.html |
 | Builders can't change the backend without me | Structure: only my wrangler login can deploy; builders only see what I paste | TOOLS.md |
 
 ---
