@@ -18,4 +18,4 @@
 | [DDR-014](DDR-014.md) | 2026-12-11 | /entries route and eval rows in the Trust Boundary | Claude Code (Claude Opus 5.5) | under 0.1 | checked against the Worker, the eval file and index.html | Done |
 | [DDR-015](DDR-015.md) | 2026-12-11 | SELF-REVIEW evidence links; typing my confirmation answers | Claude Code (Claude Opus 5.5) | under 0.2 | links open; answers match what I said | Done; improvements column and Homogenization Check still mine |
 | [DDR-016](DDR-016.md) | 2026-12-11 | Audit 2 facts (verdicts left for me) | Claude Code (Claude Opus 5.5) | under 0.2 | dates from git log; drift rechecked with grep | Done; verdicts still mine |
-| [DDR-017](DDR-017.md) | 2026-12-11 | Audit 2 mechanical rewrites: TOOLS, SKILLS, ARCHITECTURE, CSS tokens, DESIGN, STYLE | Claude Code (Claude Opus 5.5) | under 0.3 | no hex outside :root; page evals | In progress |
+| [DDR-017](DDR-017.md) | 2026-12-11 | Audit 2 mechanical rewrites: TOOLS, SKILLS, ARCHITECTURE, CSS tokens, DESIGN, STYLE | Claude Code (Claude Opus 5.5) | under 0.3 | no hex outside :root; page evals 6/6 | Done; USERS rewrite and production verdict still mine |

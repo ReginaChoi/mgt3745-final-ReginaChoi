@@ -11,6 +11,7 @@ The values below are the design tokens already used in `styles.css`. No new colo
 - color-primary: "#123552"
 - color-error: "#922020"
 - color-focus: "#b16d00"
+- color-success: "#1d5b32", color-success-surface: "#eef5f0", color-muted: "#5a6775", color-border: "#526578", color-divider: "#b8c5d0", color-surface: "#eef2f6", color-on-primary: "#fff" (added as tokens 2026-12-11 in Audit 2. These colors were already hard-coded in styles.css; making them tokens adds no new color. The unused gold accent `#B39051` is removed, and `#a02020` now uses color-error. docs/DDR-017.md)
 - font-body: "Arial, Helvetica, sans-serif"
 - space-unit: "0.75rem"
 - radius: "0.3rem"

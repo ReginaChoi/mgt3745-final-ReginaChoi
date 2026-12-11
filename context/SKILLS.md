@@ -9,7 +9,7 @@ Load-on-demand: an agent reads the heading first and the body only when relevant
 **Do:** check `res.ok`; on failure, read `res.text()` and put it in the
 status element with `textContent`; wrap the call in try/catch for network
 errors; never throw to the console.
-**Because:** localStorage never failed; the network does (ADR-002).
+**Because:** localStorage never failed; the network does (the HW4 ADR-002 in context/ARCHITECTURE.md, not docs/ADR-002.md; reference clarified in Audit 2, 2026-12-11).
 
 ## Delegation guidance: what to paste, what to check first
 **Paste, in order:** PROJECT, FEATURES (rows marked), STYLE, STANDARDS, TOOLS, then the current page files. One instruction line naming the files it may touch.
