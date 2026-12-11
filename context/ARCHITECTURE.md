@@ -88,7 +88,7 @@ Easier: evidence now survives a cleared cache and follows the student to a diffe
 
 Harder, and what this still does not fix: there is no per-user separation in the evidence table. Anyone who has the deployed URL can see and add to the same shared rows; nothing about this build distinguishes one student's evidence from another's. Offline use is also gone. The HW3 version worked with no network at all; this version cannot load or save anything without reaching Cloudflare, which is a real regression for a student without reliable wifi. Testing is also harder now, since triggering a failure (a bad response, an unreachable server) requires deliberately breaking something rather than just reading the code.
 
-**Revisit trigger:** when a second real student needs their own private evidence, separate from anyone else using the deployed URL. That is ADR-003 territory: some form of per-user identity, which this build does not have and was never asked to have this week.
+**Revisit trigger:** when a second real student needs their own private evidence, separate from anyone else using the deployed URL. That is ADR-003 territory: some form of per-user identity, which this build does not have and was never asked to have this week. *(Note, Audit 2, 2026-12-11: there is no ADR-003. The trigger was hit after the real-user sessions and decided in [docs/ADR-002.md](../docs/ADR-002.md), which kept the shared table and chose display-only privacy instead of per-user identity.)*
 
 ---
 
