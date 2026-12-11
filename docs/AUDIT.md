@@ -28,4 +28,6 @@ How it was run: facts gathered with `.github/prompts/audit.prompt.md` (last-chan
 - 2026-11-17: PR #1 merged into `main` (merge commit `729a4a5`, original commit dates kept). Follow-up fixes in PR #2: DDR-001 date and crossing, EVALS.md guardrail, README rollback runbook (docs/DDR-005.md).
 - Not changed in this audit: styles.css color drift (planned before Dec 3), and USERS.md (waits on real users).
 
+**Confirmed by me (2026-12-11):** Yes, I agree with the verdicts overall. Most files needed to be rewritten because they were outdated or did not match the project anymore. USERS and TOOLS were still accurate, so I would keep them. I would also keep STYLE because the differences in the colors were already documented and fixed separately.
+
 ## Audit 2: <YYYY-MM-DD> (final-iteration window, December 9 to 14)
