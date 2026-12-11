@@ -26,4 +26,6 @@ Decision: **iterate, but not with the alternative as committed.** This is a devi
 
 Next, with the same metric and threshold: observe at least 2 more users on the new version, timed from opening the page, and rerun `evidence-in-window.js` for each.
 
+**Deviation (2026-12-11):** I missed my own 2026-12-09 deadline for the two more sessions. I held them until the consolidated Project 1 feedback, which the professor posted on 2026-12-04 (later than planned, as his announcement says), so I could act on it first. In the five days left before Dec 9, the people I asked weren't available because of finals and other commitments, so I couldn't schedule two sessions in time. The sessions ran on 2026-12-__ and 2026-12-__, inside the Dec 9–14 final-iteration window. The metric and threshold did not change: same 5-minute measure, same "2 of 2" rule, decided on the new sessions' data. This note was committed before the sessions ran.
+
 Reversal trigger: if fewer than 2 of the next 2 users save within 5 minutes on the new version, or if any of them says they weren't sure what to write, add example evidence under each skill (the committed alternative) and observe again. If the guardrail breaks even once, stop sessions until it's fixed.
