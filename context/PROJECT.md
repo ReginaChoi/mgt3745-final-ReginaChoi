@@ -25,6 +25,8 @@ This is a wicked problem, so SkillPath is a temporary resolution, not a solution
 - **Leading indicator:** the number of users who save **at least one piece of evidence within 5 minutes** of opening the page in their first observed session, with no help from me. Target: at least 2 of 3. Observed and timed, recorded in docs/FEEDBACK.md.
 - **Guardrail:** the evidence table is shared and anyone with the URL can read it (ADR-001), so **0 entries may contain a real name, email, student ID, or grade**, checked in the D1 export after every session. Also **0 lost saves**: the page never shows "Evidenced" for a save that doesn't appear in `GET /entries`. One violation of either stops user sessions until it's fixed.
 
+**Confirmed by me (2026-12-11):** I think the targets were reasonable because they gave me a way to see if the tool was actually working. I would keep all three. The 3-skill and 5-minute targets show whether students are using the tool, and the zero personal-data target is important because other people can see the saved evidence.
+
 ## Candidate Problem
 
 I am concerned about how artificial intelligence is going to affect the field of accounting as well as future job opportunities for newly graduated students like myself. A few friends and church members have suggested that I should change my major because they think AI will take over accounting jobs, and hearing this repeatedly from people I trust has made me question how accounting students can actually prepare for a future that is so uncertain.

@@ -7,6 +7,8 @@ An accounting student who sees the skill list for their chosen path will **attac
 
 Test: the first 3 real users, observed in the Module 12 sessions. Confirmed if at least 2 of 3 save evidence unprompted. Refuted if 0 or 1 does.
 
+**Confirmed by me (2026-12-11):** Yes, I still think this was the riskiest assumption to test first. If students were not going to add evidence on their own, then the evidence log would not be very useful. I wanted to see if people would actually use it.
+
 ## Prediction Stake (committed before the deployment build and the first user session)
 <!-- Never edit the prediction text; add resolutions below it. -->
 - **Tight:** Fewer than 2 of the first 3 real users will save a piece of evidence within 5 minutes of opening the page without help. (I'm betting against my own leading-indicator target, because of how lukewarm INT-03 was: "Yes, because hopefully I'd get a job.")
@@ -15,6 +17,8 @@ Test: the first 3 real users, observed in the Module 12 sessions. Confirmed if a
   - Resolved 2026-11-19: **not supported.** Where my notes have the times, typing took as long as or longer than reading: session 1 read for about 2 minutes (10:01 to 10:03) and typed for 3; session 3 typed for about 6 (8:59 to 9:05). Session 2's start time wasn't noted, but her comments are about the text box, not the skill list. Nobody was noted switching paths.
 - **Open:** What do real users type as evidence: course names, projects, jobs, or nothing? Resolves from the D1 export after 3 sessions.
   - Resolved 2026-11-19 (D1 rows 31 to 34): one project ("Building DCF model for equity research..."), one set of classes with no course named ("Took advanced level accounting classes..."), and one job ("At my auditing firm I presented... our findings"). Nobody typed nothing, and nobody named a specific course.
+
+**Confirmed by me (2026-12-11):** I expected that because INT-03 seemed more interested in looking at the skills than actually saving evidence. I thought people might like seeing the skills but not be in a hurry to add anything.
 
 ## Guardrail (stop rule for the Module 12 deployment)
 Copied from the PROJECT.md success measures so the stop number sits next to the evals that check it.
@@ -59,6 +63,8 @@ The page evals load app.js into a small fake DOM with a fake fetch, so they neve
 Untested as of 2026-11-12. Resolved here after the first 3 user sessions; the RAT above stays unchanged.
 
 **2026-11-19: confirmed, weakly.** The test was "at least 2 of 3 save evidence unprompted": 3 of 3 did, with no help, on the deployed page (D1 rows 31, 32/33 and 34; docs/FEEDBACK.md). So students who see the skills will attach evidence on their own. What the RAT didn't test, and the sessions showed: it was slow (0 of 3 within 5 minutes), one entry is vague ("advanced level accounting classes"), every user saved only one skill, and nobody would be very disappointed to lose the tool (0 very, 1 somewhat, 2 not). The assumption holds; the product doesn't yet make it worth doing. Written by Claude Code from the raw rows and notes (docs/DDR-010.md).
+
+**Confirmed by me (2026-12-11):** I agree with keeping it as confirmed, weakly. All 3 users saved evidence without help, but they took longer than expected and only saved one skill each. They also did not seem very upset about losing the tool, so I still think it needs improvement.
 
 ## Production verdict
 After Module 12: what real users did against the outcome, leading indicator, and guardrail in context/PROJECT.md.
