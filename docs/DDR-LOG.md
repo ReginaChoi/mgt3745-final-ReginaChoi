@@ -16,3 +16,4 @@
 | [DDR-012](DDR-012.md) | 2026-11-19 | Second grader for the real-user evidence rows | ChatGPT (OpenAI) | n/a | 11 of 12 agree | Done; my answers weren't committed first (noted) |
 | [DDR-013](DDR-013.md) | 2026-11-19 | Record both gradings, agreement count | Claude Code (Claude Opus 5.5) | under 0.1 | answers checked against what I pasted | Done |
 | [DDR-014](DDR-014.md) | 2026-12-11 | /entries route and eval rows in the Trust Boundary | Claude Code (Claude Opus 5.5) | under 0.1 | checked against the Worker, the eval file and index.html | Done |
+| [DDR-015](DDR-015.md) | 2026-12-11 | SELF-REVIEW evidence links; typing my confirmation answers | Claude Code (Claude Opus 5.5) | under 0.2 | links open; answers match what I said | In progress |
