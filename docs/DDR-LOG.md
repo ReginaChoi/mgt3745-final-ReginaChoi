@@ -24,3 +24,4 @@
 | [DDR-020](DDR-020.md) | 2026-12-11 | Type my final write-ups into six files; AC-17 row before the build | Claude Code (Claude Opus 5.5) | under 0.2 | blocks match my text | Done |
 | [DDR-021](DDR-021.md) | 2026-12-12 | Final gaps: README record and AI Use, DDR-001/002 Outcome sections, Audit 2 PR column | Claude Code (Claude Opus 5.5) | under 0.2 | links resolve; PR numbers match; table columns counted | Done |
 | [DDR-022](DDR-022.md) | 2026-12-12 | AC-17 page eval; README links to every scaffold file | Claude Code (Claude Opus 5.5) | under 0.2 | eval fails without AC-17; npm test 11/11; links resolve | Done |
+| [DDR-023](DDR-023.md) | 2026-12-12 | Rollback drill on production; net hours in DDR-011 to 022; check-in response | Claude Code (Claude Opus 5.5) | about 0.3 | drill checks; npm test | In progress |
