@@ -50,13 +50,15 @@ Milestone check-in items 1 to 8 are numbered in the first column.
 | 5 | RAT and Prediction Stake | [context/EVALS.md](context/EVALS.md) |
 | 6 | First DDR (bolt.new, F-06) and the delegation log | [docs/DDR-001.md](docs/DDR-001.md) (2026-10-01), [docs/DDR-LOG.md](docs/DDR-LOG.md) |
 | 7 | Context Scaffold Audits 1 (2026-11-12) and 2 (2026-12-11), made with the prompt file [.github/prompts/audit.prompt.md](.github/prompts/audit.prompt.md) | [docs/AUDIT.md](docs/AUDIT.md) |
+| | Rest of the Context Scaffold | [context/STYLE.md](context/STYLE.md), [context/DESIGN.md](context/DESIGN.md), [context/STANDARDS.md](context/STANDARDS.md), [context/SKILLS.md](context/SKILLS.md), [context/CLAUDE.md](context/CLAUDE.md), [context/AGENTS.md](context/AGENTS.md) |
+| | Pointer files and the pull request template | [AGENTS.md](AGENTS.md), [.github/copilot-instructions.md](.github/copilot-instructions.md), [.github/pull_request_template.md](.github/pull_request_template.md) |
 | 8 | Sourcing Audit (HW7) and the tools ledger | [docs/SOURCING-AUDIT.md](docs/SOURCING-AUDIT.md), [context/TOOLS.md](context/TOOLS.md) |
 | | Decision memo (criteria committed 2026-11-17, before deployment; resolved 2026-11-19; decided again 2026-12-11 after sessions 4 and 5: build the example evidence) | [docs/DECISION-001.md](docs/DECISION-001.md) |
 | | ADR-002: each visitor sees only their own evidence | [docs/ADR-002.md](docs/ADR-002.md) |
 | | Judgment eval for the real-user rows (two graders) | [docs/JUDGMENT-SESSIONS.md](docs/JUDGMENT-SESSIONS.md) |
 | | Real-user feedback (5 sessions: 3 on 2026-11-18, 2 on 2026-12-11) and raw query output | [docs/FEEDBACK.md](docs/FEEDBACK.md), [docs/audit-evidence/](docs/audit-evidence/) |
 | | Deployment notes | [docs/DEPLOY.md](docs/DEPLOY.md) |
-| | Code evals (`npm test`, 10/10 on 2026-12-12) | [evals/page.test.js](evals/page.test.js), [evals/worker.test.js](evals/worker.test.js) |
+| | Code evals (`npm test`; 11/11 with the AC-17 eval) | [evals/page.test.js](evals/page.test.js), [evals/worker.test.js](evals/worker.test.js) |
 | | Decision-metric queries | [evals/queries/](evals/queries/README.md) |
 | | Worker (backend) and D1 schema | [worker/src/index.js](worker/src/index.js), [worker/wrangler.toml](worker/wrangler.toml), [worker/schema.sql](worker/schema.sql) |
 | | AC-17 example evidence, hand-built by me (Must-be F-03) | [docs/DDR-019.md](docs/DDR-019.md) |
