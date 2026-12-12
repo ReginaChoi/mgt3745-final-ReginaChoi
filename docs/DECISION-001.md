@@ -5,6 +5,8 @@ The choice: after the first three real users, either **keep F-03 unchanged** or 
 ## Committed before the evidence (2026-11-17)
 **Status: draft, written by Claude Code from the thresholds already in context/PROJECT.md (docs/DDR-006.md). I confirm or change it before the first user session, and any change gets a dated line here.**
 
+**Status now (2026-12-12):** no longer a draft. The criteria above are kept as committed in `db8618c`; I confirmed the deviation on 2026-12-11 and the decision is resolved below (build the example evidence, AC-17).
+
 Default action: keep F-03 unchanged (cheap and reversible, no code change).
 Owner and deadline: Regina Choi; decided by 2026-12-09, the start of the final-iteration window.
 Evidence that would change it:
