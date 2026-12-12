@@ -53,6 +53,7 @@ Platform, data, privacy, scope, and relevant limits: this is a tracking system, 
 - AC-14, state-driven (added 2026-11-19, docs/DDR-010.md): WHILE the student types evidence, THE SYSTEM SHALL grow the box to show all of the text and show the character count out of 200. From session 2: the one-line box hid the start of what they typed.
 - AC-15, event-driven (added 2026-11-19): WHEN a save succeeds, THE SYSTEM SHALL show the saved text and its skill in a confirmation. From session 2: the text "just disappears, so i cant tell if it really was saved".
 - AC-16, state-driven (added 2026-11-19): WHILE a career path is selected, THE SYSTEM SHALL show how many of its skills have the student's evidence, and SHALL say "Done" when all of them do. From session 2: "is that it?"
+- AC-17, state-driven (added 2026-12-11, before the build; hand-built, docs/DDR-019.md): WHILE a career path is selected, THE SYSTEM SHALL show one example of evidence under each of its skills. The example is never saved as evidence and never counts toward progress (AC-16). From session 4: "I knew what to write for one other 2 not really" (the DECISION-001 reversal trigger).
 
 ### F-06 - Exportable skill summary
 
