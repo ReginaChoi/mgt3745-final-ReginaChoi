@@ -21,4 +21,4 @@
 | [DDR-017](DDR-017.md) | 2026-12-11 | Audit 2 mechanical rewrites: TOOLS, SKILLS, ARCHITECTURE, CSS tokens, DESIGN, STYLE | Claude Code (Claude Opus 5.5) | under 0.3 | no hex outside :root; page evals 6/6 | Done; USERS rewrite and production verdict still mine |
 | [DDR-018](DDR-018.md) | 2026-12-11 | Sessions 4 and 5 write-up; leading indicator and guardrail rerun | Claude Code (Claude Opus 5.5) | under 0.2 | quotes match my notes; window row ids match | Done; production verdict and decision still mine |
 | [DDR-019](DDR-019.md) | 2026-12-11 | AC-17 example evidence under each skill | **Kept human** (Codespaces) | about 1 h planned | 9 skills checked on the deployed page; page evals | Planned |
-| [DDR-020](DDR-020.md) | 2026-12-11 | Type my final write-ups into six files; AC-17 row before the build | Claude Code (Claude Opus 5.5) | under 0.2 | blocks match my text | In progress |
+| [DDR-020](DDR-020.md) | 2026-12-11 | Type my final write-ups into six files; AC-17 row before the build | Claude Code (Claude Opus 5.5) | under 0.2 | blocks match my text | Done |

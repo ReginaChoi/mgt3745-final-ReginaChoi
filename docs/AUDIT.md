@@ -54,4 +54,9 @@ How it was run: facts gathered with `.github/prompts/audit.prompt.md` by Claude 
 | .github/copilot-instructions.md (pointer) | 2026-11-02 (`004a251`, template) | CLAUDE.md, STANDARDS.md, DESIGN.md, FEATURES.md | Points, doesn't copy. No conflict | none || Keep, because Audit 2 did not find any problems with it. |
 
 ### Changes made
-- (mine to fill in after the verdicts)
+- 2026-12-11: PR #14 (CSS colors as tokens, unused accent removed; DESIGN, STYLE, TOOLS, SKILLS, ARCHITECTURE; docs/DDR-017.md) and PR #15 (sessions 4 and 5 in FEEDBACK; docs/DDR-018.md).
+- 2026-12-11: updated DECISION-001 with the results from sessions 4 and 5 and my decision to add example evidence.
+- 2026-12-11: updated EVALS.md with the results from all five users.
+- 2026-12-11: updated USERS.md with what I learned from the five user sessions.
+- 2026-12-11: updated SELF-REVIEW.md with my improvements and Homogenization Check.
+- Example evidence under each skill (AC-17): specified in FEATURES.md and DDR-019 on 2026-12-11; I add a dated line here when it is built.
