@@ -6,9 +6,9 @@
 - Worker API (Cloudflare): https://mgt3745-hw4.rchoi47.workers.dev/entries
 - Page (GitHub Pages): https://reginachoi.github.io/mgt3745-final-ReginaChoi/ (deployed 2026-11-17, [docs/DEPLOY.md](docs/DEPLOY.md))
 
-**Status:** deployed; three real users observed on 2026-11-18 ([docs/FEEDBACK.md](docs/FEEDBACK.md)); iterating. 3 of 3 saved evidence with no help, but 0 of 3 within 5 minutes, so [DECISION-001](docs/DECISION-001.md) is resolved as iterate. On 2026-11-19 I shipped session 2's fixes (an evidence box that grows, a save confirmation, a progress line) and fixed AC-6: the page had been showing every visitor's evidence as the student's own ([ADR-002](docs/ADR-002.md)). `npm test` passes 10/10. Next: at least 2 more users on the new version, then the production verdict.
+**Status (2026-12-11):** The website is deployed and I tested it with five real users. None of the five users reached the goal of having evidence for at least three skills. On the old version, 0 of 3 users saved evidence within five minutes. After I made the fixes, 2 of 2 users saved within five minutes. The guardrail held, and no personal information was entered. I am adding example evidence under each skill based on the user feedback. I think the results show problem-solution fit, but not product-market fit. ([docs/FEEDBACK.md](docs/FEEDBACK.md), [DECISION-001](docs/DECISION-001.md), [production verdict](context/EVALS.md#production-verdict))
 
-**Hours spent:** 40.65 recorded so far: final project 9.4 (my own time, not counting Claude Code's; agent time is in each DDR), HW3 14 (mgt3745-hw3 README), HW4 12 (mgt3745-hw4 README), HW5 5.25 (tool run plus review and fixes, [docs/DDR-001.md](docs/DDR-001.md)). HW1, HW2 and HW7 weren't tracked, so the real total is higher.
+**Hours spent:** 44.65 recorded so far: final project 13.4 (my own time, not counting Claude Code's; agent time is in each DDR), HW3 14 (mgt3745-hw3 README), HW4 12 (mgt3745-hw4 README), HW5 5.25 (tool run plus review and fixes, [docs/DDR-001.md](docs/DDR-001.md)). HW1, HW2 and HW7 weren't tracked, so the real total is higher.
 
 ## See It Work
 
@@ -28,13 +28,13 @@ cd worker && npx wrangler dev
 
 ## Rollback Runbook
 
-Status as of 2026-11-17: **written, not yet tried.** The data half was tested once: on 2026-11-12 a D1 export was restored locally with 12/12 rows (docs/DDR-003.md). A Worker rollback hasn't been run yet; I'll run it once before the first user session and add a dated note to docs/AUDIT.md.
+Status as of 2026-12-11: **written, Worker rollback not tested.** The rollback instructions are written, but I have not tested the Worker rollback yet. The data half was tested once: on 2026-11-12 a D1 export was restored locally with 12/12 rows (docs/DDR-003.md). I planned to run the Worker rollback before the first user session and didn't.
 
 1. **Back up the data first:** `cd worker && npx wrangler d1 export mgt3745-entries --remote --output=backup.sql` (backup.sql is git-ignored).
 2. **Roll the Worker back:** `npx wrangler deployments list`, then `npx wrangler rollback <version-id>` for the last good version.
 3. **Roll the page back:** `git revert <bad-commit>` and push to `main`; GitHub Pages redeploys from it.
 4. **Remove a bad write:** `npx wrangler d1 execute mgt3745-entries --remote --command "DELETE FROM evidence WHERE id = <id>"`, or rebuild the table from backup.sql.
-5. **Check:** `npm test` passes 4/4 against the deployed Worker, and `GET /entries` matches the export.
+5. **Check:** `npm test` passes (10/10 as of 2026-11-19) against the deployed Worker, and `GET /entries` matches the export.
 
 ## The Record
 

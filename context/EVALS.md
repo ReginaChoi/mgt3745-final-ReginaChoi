@@ -71,6 +71,10 @@ After Module 12: what real users did against the outcome, leading indicator, and
 
 **Interim, 2026-11-19 (n = 3, before the AC-14 to AC-16 fixes):** outcome 0 of 3 (each user ended with 1 skill Evidenced; the target is 3 or more for at least 2 of 3); leading indicator 0 of 3 (target at least 2 of 3); guardrail held (0 personal-data rows, 0 lost saves). Against the targets in context/PROJECT.md, that's a miss on both outcome and leading indicator. The final production verdict waits for at least 2 more users on the new version (docs/DECISION-001.md) and is mine to write in the Dec 9 to 14 window.
 
+**Final, 2026-12-11 (n = 5), in my words:** After testing with five users, 0 of 5 reached the goal of having evidence for at least three skills, so I did not meet my outcome target. On the old version, 0 of 3 users saved evidence within five minutes. After I made the fixes, 2 of 2 users were able to save within five minutes. The guardrail also held, since no personal information was entered. I think the changes made the website easier to use, but students still need more help adding evidence to different skills. I believe I showed problem-solution fit, but I do not think I have shown product-market fit yet.
+
+Evidence: [FEEDBACK.md](../docs/FEEDBACK.md); [leading-indicator-2026-11-19.txt](../docs/audit-evidence/leading-indicator-2026-11-19.txt) and [leading-indicator-2026-12-11.txt](../docs/audit-evidence/leading-indicator-2026-12-11.txt) (guardrail: 37 rows, 0 flagged); disappointment 0 very, 2 somewhat, 3 not, out of 5.
+
 ---
 
 ## HW5 record (kept unchanged)

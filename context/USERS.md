@@ -56,3 +56,9 @@ Circumstances (known): E&O work is added on top of his full daily workload, not 
 Needs (known): A reliable way to track which lots he's already located.
 Constraints (known): Existing digital tools don't solve this problem, which is why he still uses paper.
 Evidence IDs: INT-02.
+
+## What the five real users taught me (2026-12-11, Audit 2 rewrite)
+
+After testing with five real users, I learned that students could save evidence without help, but most of them only saved one skill. The first three users took more than five minutes on the old version. After I fixed the text box and save confirmation, both users on the new version saved within five minutes. However, session 4 was still unsure what to write for two of the skills. This showed me that the fixes helped, but I still needed to make the instructions and examples clearer.
+
+Roles (from [docs/FEEDBACK.md](../docs/FEEDBACK.md)): accounting student, two accounting graduates, a finance student (outside the segment), and an accounting student. This adds four people in or near PROFILE-01 to INT-03's single interview.

@@ -31,3 +31,11 @@ Next, with the same metric and threshold: observe at least 2 more users on the n
 **Deviation (2026-12-11):** I missed my own 2026-12-09 deadline for the two more sessions. I held them until the consolidated Project 1 feedback, which the professor posted on 2026-12-04 (later than planned, as his announcement says), so I could act on it first. In the five days left before Dec 9, the people I asked weren't available because of finals and other commitments, so I couldn't schedule two sessions in time. The sessions ran on 2026-12-__ and 2026-12-__, inside the Dec 9–14 final-iteration window. The metric and threshold did not change: same 5-minute measure, same "2 of 2" rule, decided on the new sessions' data. This note was committed before the sessions ran.
 
 Reversal trigger: if fewer than 2 of the next 2 users save within 5 minutes on the new version, or if any of them says they weren't sure what to write, add example evidence under each skill (the committed alternative) and observe again. If the guardrail breaks even once, stop sessions until it's fixed.
+
+## Decision after sessions 4 and 5 (2026-12-11, in my words)
+
+After all five user sessions, 0 of 5 users reached the goal of having evidence for at least three skills. My original rule said to add example evidence if users were still having trouble saving evidence within five minutes. I did not add the examples right away because I wanted to fix the problems from session 2 first, such as the text box and save confirmation. After those fixes, both new users saved within five minutes, but session 4 was still unsure what to write for two of the skills. Because of this, I decided to add an example under each skill to make it easier for students to understand what kind of evidence they can enter.
+
+**Decision: build the example evidence.** I decided to build the example evidence because session 4 showed that the instructions were still not clear enough. The user said they were unsure what to write for two of the skills. Since my rule said to add examples if even one of the next two users was unsure, I decided to follow that rule. I will add one simple example under each skill.
+
+Evidence: [FEEDBACK.md](FEEDBACK.md) sessions 4 and 5; [leading-indicator-2026-12-11.txt](audit-evidence/leading-indicator-2026-12-11.txt). Built as AC-17, by hand ([DDR-019](DDR-019.md)).
