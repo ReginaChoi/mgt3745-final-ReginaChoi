@@ -24,6 +24,17 @@
       skills: ['Interpreting tax regulation', 'Handling confidential records', 'Documenting a decision trail']
     }
   ];
+      const skillExamples = {
+    'Reviewing documents for missing detail': 'MGT 4041 audit case: reviewed financial records and checked for missing information.',
+    'Applying compliance rules': 'MGT 4047 ethics case: applied accounting rules to evaluate a business decision.',
+    'Explaining findings to a client': 'MGT 4041 audit project: explained an audit finding and why it needed attention.',
+    'Investigating inconsistencies': 'MGT 4046 analytics project: analyzed accounting data to identify unusual transactions.',
+    'Building a written case': 'MGT 4046 audit investigation: summarized what happened, the evidence found, and why it mattered.',
+    'Reading financial statements critically': 'MGT 4026 financial reporting case: compared financial statements and investigated unusual changes.',
+    'Interpreting tax regulation': 'MGT 4010 taxation case: applied federal tax rules to determine how business income should be reported.',
+    'Handling confidential records': 'MGT 4047 ethics case: reviewed how accountants should protect confidential financial information.',
+    'Documenting a decision trail': 'MGT 4046 analytics project: documented the steps used to analyze accounting data and explain the results.'
+  };
 
   const pathSelect = document.querySelector('#path-select');
   const skillSelect = document.querySelector('#skill-select');
@@ -177,6 +188,11 @@
       statusElement.textContent = storedText ? 'Evidenced' : 'Not yet evidenced';
 
       listItem.append(nameElement, statusElement);
+      
+      const exampleElement = document.createElement('p');
+      exampleElement.className = 'skill-example';
+      exampleElement.textContent = 'Example: ' + skillExamples[skillName];
+      listItem.append(exampleElement);
 
       if (storedText) {
         const evidenceElement = document.createElement('p');

@@ -107,3 +107,4 @@ textarea:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 
 }
 
 #copy-status { color: var(--color-success); margin-top: 0.5rem; }
+.skill-example { flex: 1 1 100%; color: var(--color-muted); font-size: 0.9rem; margin: 0.25rem 0 0; overflow-wrap: anywhere; }
