@@ -74,7 +74,7 @@ Pulled 2026-11-19 by Claude Code (docs/DDR-007.md); raw output in [audit-evidenc
 | 2026-11-19 02:05 | 34 | audit | Explaining findings to a client | 1 save; user 3 (9:05 PM ET, matches my notes) |
 | 2026-12-11 22:12 | 37 | government | Interpreting tax regulation | my own test save before the sessions (DDR-018), not a user |
 | 2026-12-11 22:54 | 38 | forensic | Reading financial statements critically | 1 save; user 4 (5:54 PM ET, I confirmed it's his) |
-| 2026-12-11 23:22 | 39 | forensic | Reading financial statements critically | 1 save; user 5 (6:22 PM ET, I confirmed it's theirs) |
+| 2026-12-11 23:22 | 39 | forensic | Reading financial statements critically | 1 save; user 5 (6:22 PM ET, I confirmed it's hers) |
 
 Guardrail (`guardrail-personal-data.js`): 32 rows, 0 flagged; I still read every row myself.
 
