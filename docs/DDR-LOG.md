@@ -23,3 +23,4 @@
 | [DDR-019](DDR-019.md) | 2026-12-11 | AC-17 example evidence under each skill | **Kept human** (Codespaces) | about 1 h planned | page evals 6/6; phone and laptop checked | Done (PR #17); Claude Code explained the pattern, I typed it |
 | [DDR-020](DDR-020.md) | 2026-12-11 | Type my final write-ups into six files; AC-17 row before the build | Claude Code (Claude Opus 5.5) | under 0.2 | blocks match my text | Done |
 | [DDR-021](DDR-021.md) | 2026-12-12 | Final gaps: README record and AI Use, DDR-001/002 Outcome sections, Audit 2 PR column | Claude Code (Claude Opus 5.5) | under 0.2 | links resolve; PR numbers match; table columns counted | Done |
+| [DDR-022](DDR-022.md) | 2026-12-12 | AC-17 page eval; README links to every scaffold file | Claude Code (Claude Opus 5.5) | under 0.2 | eval fails without AC-17; 7/7; links resolve | In progress |
