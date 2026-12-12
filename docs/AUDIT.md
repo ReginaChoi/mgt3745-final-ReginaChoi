@@ -59,4 +59,4 @@ How it was run: facts gathered with `.github/prompts/audit.prompt.md` by Claude 
 - 2026-12-11: updated EVALS.md with the results from all five users.
 - 2026-12-11: updated USERS.md with what I learned from the five user sessions.
 - 2026-12-11: updated SELF-REVIEW.md with my improvements and Homogenization Check.
-- Example evidence under each skill (AC-17): specified in FEATURES.md and DDR-019 on 2026-12-11; I add a dated line here when it is built.
+- Example evidence under each skill (AC-17): specified in FEATURES.md and DDR-019 on 2026-12-11; built by me on 2026-12-11 in PR #17.
