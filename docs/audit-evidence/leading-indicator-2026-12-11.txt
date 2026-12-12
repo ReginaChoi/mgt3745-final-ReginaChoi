@@ -1,0 +1,26 @@
+# Leading indicator (DECISION-001) on the 2026-11-19 version: a save within 5 minutes of opening the page, no help. Times UTC (ET + 5). Pulled 2026-12-12 02:15 UTC, DDR-018.
+# Session 4 opened 5:53 PM ET (my notes, to the minute), so the 5-minute window starts at 22:53:00 UTC, the earliest possible open time. Session 5 opened 6:19 PM ET. Row 37 (22:12:49 UTC) is my own test save before the sessions, not a user.
+
+## S4 first 5 min
+$ node evals/queries/evidence-in-window.js "2026-12-11 22:53" "2026-12-11 22:58"
+38 2026-12-11 22:54:01 forensic | Reading financial statements critically
+saved in window: 1 (at least 1 counts as "saved evidence")
+
+## S4 whole session
+$ node evals/queries/evidence-in-window.js "2026-12-11 22:53" "2026-12-11 22:55"
+38 2026-12-11 22:54:01 forensic | Reading financial statements critically
+saved in window: 1 (at least 1 counts as "saved evidence")
+
+## S5 first 5 min
+$ node evals/queries/evidence-in-window.js "2026-12-11 23:19" "2026-12-11 23:24"
+39 2026-12-11 23:22:52 forensic | Reading financial statements critically
+saved in window: 1 (at least 1 counts as "saved evidence")
+
+## S5 whole session
+$ node evals/queries/evidence-in-window.js "2026-12-11 23:19" "2026-12-11 23:24"
+39 2026-12-11 23:22:52 forensic | Reading financial statements critically
+saved in window: 1 (at least 1 counts as "saved evidence")
+
+## Guardrail
+$ node evals/queries/guardrail-personal-data.js
+rows: 37, flagged for review: 0
