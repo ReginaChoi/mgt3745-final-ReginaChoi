@@ -28,13 +28,17 @@ cd worker && npx wrangler dev
 
 ## Rollback Runbook
 
-Status as of 2026-12-11: **written, Worker rollback not tested.** The rollback instructions are written, but I have not tested the Worker rollback yet. The data half was tested once: on 2026-11-12 a D1 export was restored locally with 12/12 rows (docs/DDR-003.md). I planned to run the Worker rollback before the first user session and didn't.
+Status as of 2026-12-12: **tested once, on production, steps 1, 2, 4 and 5** ([DDR-023](docs/DDR-023.md), dated note in [docs/AUDIT.md](docs/AUDIT.md)). From 04:33 to 04:35 UTC, with nobody using the site: backed up D1 (41 rows, matching `GET /entries`); rolled the Worker back to the previous version and forward again (saves from the site were unavailable for about 25 seconds); added a marked drill row (id 44) and deleted it; `npm test` 11/11 after. Step 3 was not run as a drill: every merge to `main` has redeployed Pages, so the redeploy itself is exercised, but a `git revert` on `main` has not been tried.
+
+**Found in the drill:** the previous Worker version (`e5fc8b4f`, HW4) allows only an old Codespaces origin, not `https://reginachoi.github.io`. Rolling back past 2026-11-17 makes the page unable to save. So the "last good version" in step 2 is `dfeca5f8` or later, and a rollback to anything older must be followed by redeploying the CORS fix.
+
+Before 2026-12-12, in my words: the rollback instructions are written, but I have not tested the Worker rollback yet. The data half was tested once: on 2026-11-12 a D1 export was restored locally with 12/12 rows (docs/DDR-003.md). I planned to run the Worker rollback before the first user session and didn't.
 
 1. **Back up the data first:** `cd worker && npx wrangler d1 export mgt3745-entries --remote --output=backup.sql` (backup.sql is git-ignored).
-2. **Roll the Worker back:** `npx wrangler deployments list`, then `npx wrangler rollback <version-id>` for the last good version.
+2. **Roll the Worker back:** `npx wrangler deployments list`, then `npx wrangler rollback <version-id>` for the last good version (`dfeca5f8` or later: older versions block the Pages origin, see the drill note above).
 3. **Roll the page back:** `git revert <bad-commit>` and push to `main`; GitHub Pages redeploys from it.
 4. **Remove a bad write:** `npx wrangler d1 execute mgt3745-entries --remote --command "DELETE FROM evidence WHERE id = <id>"`, or rebuild the table from backup.sql.
-5. **Check:** `npm test` passes (10/10 as of 2026-11-19) against the deployed Worker, and `GET /entries` matches the export.
+5. **Check:** `npm test` passes (11/11 as of 2026-12-12) against the deployed Worker, and `GET /entries` matches the export.
 
 ## The Record
 
