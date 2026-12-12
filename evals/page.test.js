@@ -1,4 +1,4 @@
-// Page evals for app.js (F-03 AC-6, AC-13 to AC-16, and the guardrail).
+// Page evals for app.js (F-03 AC-6, AC-13 to AC-17, and the guardrail).
 // These run offline: app.js is loaded into a small fake DOM with a fake
 // fetch, so they never write a row to the production D1 table and are safe to
 // run during a user session window (worker.test.js is not).
@@ -127,4 +127,22 @@ test('AC-14: the evidence box grows with the text and shows the count', async ()
   await box.fire('input');
   assert.equal(box.style.height, (40 + 150) + 'px');
   assert.equal(p.$('#evidence-count').textContent, '150 / 200 characters');
+});
+
+test('AC-17: every skill on every path shows an example, which is never saved or counted', async () => {
+  const p = load();
+  await p.ready();
+  for (const path of ['audit', 'forensic', 'government']) {
+    await p.choosePath(path);
+    const items = p.$('#skill-list').children;
+    assert.equal(items.length, 3);
+    for (const li of items) {
+      const example = li.children.find(c => c.className === 'skill-example');
+      assert.ok(example, 'each skill has a .skill-example element');
+      assert.match(example.textContent, /^Example: \S/);
+      assert.ok(!example.textContent.includes('undefined'), 'each skill name has an example');
+    }
+    assert.match(p.$('#path-progress').textContent, /0 of 3/);
+  }
+  assert.equal(p.net.posts, 0);
 });
